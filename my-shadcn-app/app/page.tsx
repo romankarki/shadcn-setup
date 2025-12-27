@@ -1,3 +1,4 @@
+import TodoList from "@/components/TodoList";
 
 export default function Home() {
   
@@ -9,7 +10,8 @@ export default function Home() {
           Welcome to Next + Shadcn
         </h1>
 
-        <button></button>
+        <TodoList />
+
 
       </main>
     </div>
